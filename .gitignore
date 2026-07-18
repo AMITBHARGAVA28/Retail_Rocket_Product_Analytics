@@ -1,0 +1,39 @@
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Raw and generated data
+data/raw/
+data/processed/
+data/model_outputs/
+*.parquet
+*.zip
+
+# Model files
+models/
+*.joblib
+*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

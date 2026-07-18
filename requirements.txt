@@ -1,0 +1,35 @@
+# ==========================================================
+# RetailRocket Product Analytics & Purchase Prediction
+# Python 3.11+
+# ==========================================================
+
+# Core Data Processing
+pandas>=2.2.0
+numpy>=1.26.0
+pyarrow>=16.0.0
+
+# Database
+SQLAlchemy>=2.0.30
+PyMySQL>=1.1.0
+python-dotenv>=1.0.1
+
+# Machine Learning
+scikit-learn>=1.5.0
+xgboost>=2.1.0
+joblib>=1.4.0
+
+# Explainable AI
+shap>=0.46.0
+
+# Scientific Computing
+scipy>=1.13.0
+
+# Visualization
+matplotlib>=3.9.0
+
+# Notebook Environment
+jupyter>=1.0.0
+ipykernel>=6.29.0
+
+# Utilities
+tqdm>=4.66.0

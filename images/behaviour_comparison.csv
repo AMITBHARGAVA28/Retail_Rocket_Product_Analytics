@@ -1,0 +1,19 @@
+,Non Purchasers,Purchasers,Absolute Difference,Relative Ratio
+total_cart_events,0.03,2.34,2.31,78.55
+carts_per_active_day,0.02,1.06,1.04,46.53
+cart_user,0.02,0.9,0.88,46.41
+view_to_cart_rate,1.02,42.14,41.12,41.14
+max_session_duration_minutes,1.5,22.19,20.69,14.79
+avg_session_duration_minutes,1.27,16.51,15.24,13.03
+total_views,1.78,15.42,13.64,8.67
+unique_products_viewed,1.46,9.54,8.08,6.55
+observed_lifetime_days,2.31,10.36,8.05,4.49
+repeat_visitor,0.1,0.43,0.33,4.32
+unique_categories_viewed,0.86,3.43,2.56,3.97
+avg_events_per_session,1.39,4.77,3.38,3.42
+total_sessions,1.23,3.65,2.41,2.96
+active_days,1.16,2.34,1.18,2.01
+avg_availability_rate,48.25,91.22,42.97,1.89
+avg_products_per_session,1.2,1.98,0.77,1.65
+avg_categories_per_session,0.75,0.96,0.21,1.28
+recency_days,68.77,65.22,-3.56,0.95
